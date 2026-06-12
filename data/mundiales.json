@@ -1,0 +1,80 @@
+[
+  {
+    "nombre": "Copa Mundial Uruguay 1930",
+    "anio": 1930,
+    "sede": "Uruguay",
+    "campeon": "Uruguay",
+    "subcampeon": "Argentina",
+    "goleador": "Guillermo Stábile",
+    "equipos": 13,
+    "imagen": "uruguay-1930.jpg",
+    "slug": "uruguay-1930",
+    "resumen": "Primera edición de la Copa Mundial, celebrada en Uruguay como país fundador.",
+    "descripcion": "La primera Copa del Mundo fue organizada por la FIFA en Uruguay, país que celebraba su centenario. Participaron 13 selecciones y Uruguay derrotó a Argentina 4-2 en la final, consagrándose campeón del mundo por primera vez ante más de 68.000 espectadores en el Estadio Centenario de Montevideo."
+  },
+  {
+    "nombre": "Copa Mundial Francia 1998",
+    "anio": 1998,
+    "sede": "Francia",
+    "campeon": "Francia",
+    "subcampeon": "Brasil",
+    "goleador": "Davor Šuker",
+    "equipos": 32,
+    "imagen": "france-1998.png",
+    "slug": "france-1998",
+    "resumen": "Francia ganó su primer título mundial ante Brasil en una final dominada por los locales.",
+    "descripcion": "El Mundial de Francia 1998 fue el primero con 32 equipos participantes. La selección francesa, liderada por Zinedine Zidane, aplastó a Brasil 3-0 en la final con dos goles de cabeza de Zidane. El torneo estuvo marcado por la misteriosa ausencia de Ronaldo en la alineación inicial de Brasil en la final, aunque finalmente jugó."
+  },
+  {
+    "nombre": "Copa Mundial Alemania 2006",
+    "anio": 2006,
+    "sede": "Alemania",
+    "campeon": "Italia",
+    "subcampeon": "Francia",
+    "goleador": "Miroslav Klose",
+    "equipos": 32,
+    "imagen": "germany-2006.jpg",
+    "slug": "germany-2006",
+    "resumen": "Italia conquistó su cuarto título mundial venciendo a Francia en penales en Berlín.",
+    "descripcion": "El Mundial de Alemania 2006 fue recordado por el ambiente festivo en todo el país anfitrión. La final entre Italia y Francia terminó 1-1 tras la prórroga, siendo famosa por el cabezazo de Zidane a Materazzi que le costó la expulsión. Italia se impuso 5-3 en la tanda de penales, conquistando su cuarto título mundial."
+  },
+  {
+    "nombre": "Copa Mundial Sudáfrica 2010",
+    "anio": 2010,
+    "sede": "Sudáfrica",
+    "campeon": "España",
+    "subcampeon": "Países Bajos",
+    "goleador": "Thomas Müller",
+    "equipos": 32,
+    "imagen": "south-africa-2010.png",
+    "slug": "south-africa-2010",
+    "resumen": "España conquistó su primer Mundial con un gol de Iniesta en la prórroga de la final.",
+    "descripcion": "El primer Mundial celebrado en África fue un hito histórico. España dominó el torneo con su tiki-taka y venció a Países Bajos 1-0 en la final con un gol de Andrés Iniesta en el minuto 116 de prórroga. El torneo fue famoso por el vuvuzela, el sonido característico de las tribunas sudafricanas."
+  },
+  {
+    "nombre": "Copa Mundial Brasil 2014",
+    "anio": 2014,
+    "sede": "Brasil",
+    "campeon": "Alemania",
+    "subcampeon": "Argentina",
+    "goleador": "James Rodríguez",
+    "equipos": 32,
+    "imagen": "brazil-2014.png",
+    "slug": "brazil-2014",
+    "resumen": "Alemania ganó su cuarto título con el histórico 7-1 a Brasil como hito del torneo.",
+    "descripcion": "El Mundial de Brasil 2014 quedó marcado para siempre por el Mineirazo, la semifinal donde Alemania humilló a Brasil 7-1 en su propio estadio. En la final disputada en el Maracaná, Alemania venció a Argentina 1-0 con un gol de Mario Götze en la prórroga, coronándose campeón por cuarta vez."
+  },
+  {
+    "nombre": "Copa Mundial Qatar 2022",
+    "anio": 2022,
+    "sede": "Qatar",
+    "campeon": "Argentina",
+    "subcampeon": "Francia",
+    "goleador": "Kylian Mbappé",
+    "equipos": 32,
+    "imagen": "qatar-2022.jpg",
+    "slug": "qatar-2022",
+    "resumen": "Argentina campeón tras una final épica ante Francia considerada la mejor de la historia.",
+    "descripcion": "Primer Mundial en Medio Oriente, celebrado en invierno por el calor extremo de Qatar. Argentina, liderada por Lionel Messi en su última Copa del Mundo, venció a Francia en la que muchos consideran la mejor final de la historia. El partido terminó 3-3 tras la prórroga, con Kylian Mbappé anotando un hat-trick, y Argentina se impuso 4-2 en penales ganando su tercer título mundial."
+  }
+]
